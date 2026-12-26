@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { BookOpen, Bookmark, CreditCard, Sparkles } from "lucide-react";
+import { BookOpen, Bookmark, CreditCard, Smartphone, Sparkles } from "lucide-react";
 
 export function Navbar() {
   const pathname = usePathname();
@@ -10,6 +10,7 @@ export function Navbar() {
   const navItems = [
     { href: "/reader", label: "Reading Workspace", icon: BookOpen },
     { href: "/vocabulary", label: "Vocabulary", icon: Bookmark },
+    { href: "/android", label: "Android Prototype", icon: Smartphone },
     { href: "/pricing", label: "Pricing", icon: CreditCard },
   ];
 
